@@ -1,0 +1,28 @@
+# ---- Android / Gradle ----
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+.kotlin/
+generated/
+
+# ---- Arduino ----
+*.bin
+firmware/**/build/
+
+# ---- Secrets: never commit real credentials ----
+secrets.h
+secrets.local.*
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+*.log
+*~
